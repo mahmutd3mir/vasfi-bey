@@ -172,5 +172,10 @@
   body {
     background-color: var(--color-background);
     color: var(--color-foreground);
+    font-family: var(--font-sans);
+  }
+
+  .font-script {
+    font-family: var(--font-script);
   }
 }
