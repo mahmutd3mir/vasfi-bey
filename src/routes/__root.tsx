@@ -1,4 +1,7 @@
 import { Outlet, Link, createRootRoute, HeadContent, Scripts } from "@tanstack/react-router";
+import { SiteHeader } from "@/components/SiteHeader";
+import { SiteFooter } from "@/components/SiteFooter";
+import { WhatsAppFloat } from "@/components/WhatsAppFloat";
 
 import appCss from "../styles.css?url";
 
@@ -29,14 +32,13 @@ export const Route = createRootRoute({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
-      { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { title: "Vasfi Bey — Doğadan Sofranıza Doğal Süt, Peynir, Yoğurt ve Yumurta" },
+      { name: "description", content: "Vasfi Bey: Doğal süt, peynir, yoğurt ve taze köy yumurtası. Doğadan sofranıza güvenle, kapınıza teslim." },
+      { name: "author", content: "Vasfi Bey" },
+      { property: "og:title", content: "Vasfi Bey — Doğadan Sofranıza" },
+      { property: "og:description", content: "Doğal süt, peynir, yoğurt ve taze yumurta. Sofranızın vazgeçilmezi." },
       { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary" },
-      { name: "twitter:site", content: "@Lovable" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
       {
@@ -65,5 +67,14 @@ function RootShell({ children }: { children: React.ReactNode }) {
 }
 
 function RootComponent() {
-  return <Outlet />;
+  return (
+    <>
+      <SiteHeader />
+      <main className="min-h-[calc(100vh-5rem)]">
+        <Outlet />
+      </main>
+      <SiteFooter />
+      <WhatsAppFloat />
+    </>
+  );
 }
