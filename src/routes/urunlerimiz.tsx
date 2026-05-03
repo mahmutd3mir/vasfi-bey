@@ -5,9 +5,10 @@ import { products } from "@/data/products";
 export const Route = createFileRoute("/urunlerimiz")({
   head: () => ({
     meta: [
-      { title: "Ürünlerimiz — Vasfi Bey Doğal Süt, Peynir, Yoğurt ve Yumurta" },
-      { name: "description", content: "Doğal süt, peynir, yoğurt ve taze köy yumurtası. Vasfi Bey'in tüm ürünlerini keşfedin." },
-      { property: "og:title", content: "Ürünlerimiz — Vasfi Bey" },
+      { title: "Ürünlerimiz — Batman Doğal Süt, Peynir, Yoğurt, Köy Yumurtası" },
+      { name: "description", content: "Vasfi Bey'in Batman'daki tüm doğal ürünleri: çiğ süt, beyaz peynir, tulum peyniri, ev yoğurdu ve gezen tavuk yumurtası." },
+      { name: "keywords", content: "batman peynir, batman beyaz peynir, batman tulum peyniri, batman yoğurt, batman çiğ süt, batman köy yumurtası, batman gezen tavuk yumurtası, vasfi bey ürünleri, batman doğal süt ürünleri" },
+      { property: "og:title", content: "Ürünlerimiz — Vasfi Bey Batman" },
       { property: "og:description", content: "Tüm doğal süt ürünlerimiz ve köy yumurtamız." },
     ],
   }),
