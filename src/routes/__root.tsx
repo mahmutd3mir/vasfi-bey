@@ -35,10 +35,14 @@ export const Route = createRootRoute({
       { title: "Vasfi Bey — Doğadan Sofranıza Doğal Süt, Peynir, Yoğurt ve Yumurta" },
       { name: "description", content: "Vasfi Bey: Doğal süt, peynir, yoğurt ve taze köy yumurtası. Doğadan sofranıza güvenle, kapınıza teslim." },
       { name: "author", content: "Vasfi Bey" },
-      { property: "og:title", content: "Vasfi Bey — Doğadan Sofranıza" },
-      { property: "og:description", content: "Doğal süt, peynir, yoğurt ve taze yumurta. Sofranızın vazgeçilmezi." },
+      { property: "og:title", content: "Vasfi Bey — Doğadan Sofranıza Doğal Süt, Peynir, Yoğurt ve Yumurta" },
+      { property: "og:description", content: "Vasfi Bey: Doğal süt, peynir, yoğurt ve taze köy yumurtası. Doğadan sofranıza güvenle, kapınıza teslim." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "Vasfi Bey — Doğadan Sofranıza Doğal Süt, Peynir, Yoğurt ve Yumurta" },
+      { name: "twitter:description", content: "Vasfi Bey: Doğal süt, peynir, yoğurt ve taze köy yumurtası. Doğadan sofranıza güvenle, kapınıza teslim." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/2e00cffd-0717-430b-876f-ba108058e56a/id-preview-b79daf1b--94f007ab-a7e2-47c4-9b34-815d513bdbcd.lovable.app-1777813002242.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/2e00cffd-0717-430b-876f-ba108058e56a/id-preview-b79daf1b--94f007ab-a7e2-47c4-9b34-815d513bdbcd.lovable.app-1777813002242.png" },
     ],
     links: [
       {
