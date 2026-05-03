@@ -4,9 +4,10 @@ import { Phone, MessageCircle, Truck, Clock, MapPin } from "lucide-react";
 export const Route = createFileRoute("/iletisim")({
   head: () => ({
     meta: [
-      { title: "İletişim — Vasfi Bey, WhatsApp ile Sipariş" },
-      { name: "description", content: "Vasfi Bey'e ulaşın: 0537 576 85 85 ve 0531 688 14 14. WhatsApp ile hızlı sipariş, kapıda teslimat." },
-      { property: "og:title", content: "İletişim — Vasfi Bey" },
+      { title: "İletişim — Vasfi Bey Batman, WhatsApp Süt Siparişi" },
+      { name: "description", content: "Vasfi Bey'e ulaşın: 0537 576 85 85 ve 0531 688 14 14. Batman'da WhatsApp ile hızlı süt-peynir-yoğurt siparişi, kapıda teslimat." },
+      { name: "keywords", content: "batman sütçü iletişim, batman süt siparişi, batman whatsapp süt, vasfi bey telefon, batman süt teslimat, batman peynir siparişi" },
+      { property: "og:title", content: "İletişim — Vasfi Bey Batman" },
       { property: "og:description", content: "Telefon ve WhatsApp ile sipariş verin." },
     ],
   }),

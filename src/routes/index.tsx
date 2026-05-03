@@ -7,10 +7,11 @@ import { products } from "@/data/products";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Vasfi Bey — Doğadan Sofranıza Doğal Süt, Peynir, Yoğurt" },
-      { name: "description", content: "Doğal süt, peynir, yoğurt ve taze köy yumurtası. Sipariş verin, taze ürünler kapınıza gelsin." },
-      { property: "og:title", content: "Vasfi Bey — Doğadan Sofranıza" },
-      { property: "og:description", content: "Doğal süt, peynir, yoğurt ve taze yumurta. Kapıda teslimat." },
+      { title: "Vasfi Bey — Batman Doğal Süt, Peynir, Yoğurt ve Köy Yumurtası" },
+      { name: "description", content: "Batman'da doğal süt, peynir, yoğurt ve taze köy yumurtası. WhatsApp ile sipariş verin, kapınıza teslim." },
+      { name: "keywords", content: "batman sütçü, batman süt, batman peynir, batman yoğurt, batman köy yumurtası, vasfi bey, doğal süt batman, organik süt batman, çiğ süt batman, ev sütü batman, gezen tavuk yumurtası batman, sütçü batman whatsapp" },
+      { property: "og:title", content: "Vasfi Bey — Batman Doğal Süt Ürünleri" },
+      { property: "og:description", content: "Doğal süt, peynir, yoğurt ve taze yumurta. Batman'da kapıda teslimat." },
     ],
   }),
   component: HomePage,

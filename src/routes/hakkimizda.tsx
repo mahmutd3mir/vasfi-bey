@@ -6,9 +6,10 @@ import heroImg from "@/assets/vasfi-bey-hero.jpeg";
 export const Route = createFileRoute("/hakkimizda")({
   head: () => ({
     meta: [
-      { title: "Hakkımızda — Vasfi Bey, Doğadan Sofranıza" },
-      { name: "description", content: "Vasfi Bey ailesi olarak köyümüzde geleneksel yöntemlerle doğal süt, peynir, yoğurt ve yumurta üretiyoruz." },
-      { property: "og:title", content: "Hakkımızda — Vasfi Bey" },
+      { title: "Hakkımızda — Vasfi Bey, Batman'ın Doğal Sütçüsü" },
+      { name: "description", content: "Vasfi Bey ailesi olarak Batman'da geleneksel yöntemlerle doğal süt, peynir, yoğurt ve köy yumurtası üretiyoruz." },
+      { name: "keywords", content: "vasfi bey kim, batman sütçü, batman süt üreticisi, batman doğal süt çiftliği, batman köy ürünleri, vasfi bey hakkında" },
+      { property: "og:title", content: "Hakkımızda — Vasfi Bey Batman" },
       { property: "og:description", content: "Köyden sofranıza uzanan doğal lezzetin hikayesi." },
     ],
   }),
