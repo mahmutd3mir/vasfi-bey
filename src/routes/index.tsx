@@ -1,7 +1,8 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { Leaf, MilkIcon, Heart, Egg, Phone, MessageCircle, Truck, ShieldCheck, ArrowRight } from "lucide-react";
+import { Leaf, MilkIcon, Heart, Egg, Phone, MessageCircle, Truck, ShieldCheck, ArrowRight, Beef } from "lucide-react";
 import heroImg from "@/assets/vasfi-bey-hero.jpeg";
 import farmImg from "@/assets/farm-landscape.jpg";
+import etImg from "@/assets/et-kesimi.jpg";
 import { products } from "@/data/products";
 
 export const Route = createFileRoute("/")({
