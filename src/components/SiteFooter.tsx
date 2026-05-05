@@ -1,5 +1,6 @@
 import { Link } from "@tanstack/react-router";
-import { Leaf, Phone, MessageCircle, Truck, Heart } from "lucide-react";
+import { Phone, MessageCircle, Truck, Heart } from "lucide-react";
+import logoImg from "@/assets/vasfi-bey-logo.png";
 
 export function SiteFooter() {
   return (
@@ -7,9 +8,14 @@ export function SiteFooter() {
       <div className="container mx-auto grid gap-10 px-4 py-14 md:grid-cols-4">
         <div>
           <div className="flex items-center gap-2">
-            <div className="flex h-10 w-10 items-center justify-center rounded-full bg-primary text-primary-foreground">
-              <Leaf className="h-5 w-5" />
-            </div>
+            <img
+              src={logoImg}
+              alt="Vasfi Bey logo"
+              loading="lazy"
+              width={40}
+              height={40}
+              className="h-10 w-10 object-contain"
+            />
             <span className="font-script text-2xl text-primary">Vasfi Bey</span>
           </div>
           <p className="mt-3 text-sm text-muted-foreground">
