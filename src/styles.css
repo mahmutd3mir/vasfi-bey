@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Inter:wght@400;500;600;700&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Inter:wght@400;500;600;700&display=swap");
 @import "tailwindcss" source(none);
 @import "tw-animate-css";
 @source "../src";
@@ -105,13 +105,17 @@
   --whatsapp-foreground: oklch(0.99 0 0);
 
   /* Köy temalı özel tokenlar */
-  --gradient-hero: linear-gradient(180deg, oklch(0.985 0.012 95 / 0.4), oklch(0.985 0.012 95 / 0.95));
+  --gradient-hero: linear-gradient(
+    180deg,
+    oklch(0.985 0.012 95 / 0.4),
+    oklch(0.985 0.012 95 / 0.95)
+  );
   --gradient-leaf: linear-gradient(135deg, oklch(0.42 0.1 145), oklch(0.55 0.12 140));
   --shadow-rustic: 0 20px 50px -20px oklch(0.3 0.08 145 / 0.35);
   --shadow-card: 0 10px 30px -15px oklch(0.3 0.06 145 / 0.25);
 
-  --font-script: 'Dancing Script', cursive;
-  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-script: "Dancing Script", cursive;
+  --font-sans: "Inter", system-ui, sans-serif;
 
   --chart-1: oklch(0.5 0.12 145);
   --chart-2: oklch(0.65 0.13 55);
