@@ -5,7 +5,7 @@ export const Route = createFileRoute("/iletisim")({
   head: () => ({
     meta: [
       { title: "İletişim — Vasfi Bey Batman, WhatsApp Süt Siparişi" },
-      { name: "description", content: "Vasfi Bey'e ulaşın: 0537 576 85 85 ve 0531 688 14 14. Batman'da WhatsApp ile hızlı süt-peynir-yoğurt siparişi, kapıda teslimat." },
+      { name: "description", content: "Vasfi Bey'e ulaşın: 0537 576 85 85 ve 0530 877 85 72. Batman'da WhatsApp ile hızlı süt-peynir-yoğurt siparişi, kapıda teslimat." },
       { name: "keywords", content: "batman sütçü iletişim, batman süt siparişi, batman whatsapp süt, vasfi bey telefon, batman süt teslimat, batman peynir siparişi" },
       { property: "og:title", content: "İletişim — Vasfi Bey Batman" },
       { property: "og:description", content: "Telefon ve WhatsApp ile sipariş verin." },
@@ -16,7 +16,7 @@ export const Route = createFileRoute("/iletisim")({
 
 const phones = [
   { num: "0537 576 85 85", tel: "+905375768585", wa: "905375768585" },
-  { num: "0531 688 14 14", tel: "+905316881414", wa: "905316881414" },
+  { num: "0530 877 85 72", tel: "+905308778572", wa: "905308778572" },
 ];
 
 function ContactPage() {

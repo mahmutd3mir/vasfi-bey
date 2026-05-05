@@ -172,10 +172,10 @@ function HomePage() {
                 <Phone className="h-6 w-6" /> 0537 576 85 85
               </a>
               <a
-                href="tel:+905316881414"
+                href="tel:+905308778572"
                 className="flex items-center gap-3 rounded-2xl bg-background/95 px-6 py-4 text-lg font-bold text-primary transition-transform hover:scale-[1.02]"
               >
-                <Phone className="h-6 w-6" /> 0531 688 14 14
+                <Phone className="h-6 w-6" /> 0530 877 85 72
               </a>
               <a
                 href="https://wa.me/905375768585"
