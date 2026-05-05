@@ -146,7 +146,47 @@ function HomePage() {
         </div>
       </section>
 
-      {/* CTA — CONTACT */}
+      {/* KURBAN / ADAK / SADAKA */}
+      <section className="container mx-auto px-4 pb-4">
+        <Link
+          to="/kurban-kesimi"
+          className="group grid overflow-hidden rounded-3xl border border-border bg-card md:grid-cols-2"
+          style={{ boxShadow: "var(--shadow-card)" }}
+        >
+          <div className="relative aspect-[4/3] overflow-hidden bg-muted md:aspect-auto">
+            <img
+              src={etImg}
+              alt="Batman kurban, adak ve sadaka kesimi - helal et"
+              loading="lazy"
+              width={1280}
+              height={896}
+              className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+            />
+            <span className="absolute left-4 top-4 inline-flex items-center gap-2 rounded-full bg-accent px-3 py-1 text-[11px] font-bold uppercase tracking-widest text-accent-foreground shadow">
+              <Beef className="h-3.5 w-3.5" /> Yeni Hizmet
+            </span>
+          </div>
+          <div className="flex flex-col justify-center p-8 md:p-10">
+            <p className="text-xs font-semibold uppercase tracking-widest text-accent">
+              Helal Kesim Hizmeti
+            </p>
+            <h2 className="mt-2 font-script text-4xl text-primary md:text-5xl">
+              Kurban, Adak & Sadaka Kesimi
+            </h2>
+            <p className="mt-4 text-base text-muted-foreground">
+              İslami şartlara tam uygun şekilde, ehil kişiler tarafından
+              hijyenik ortamda <strong className="text-primary">küçükbaş ve
+              büyükbaş</strong> hayvan kesimi siparişleriniz alınır. Adaklık,
+              sadaka ve kurbanlık kesimleriniz titizlikle hazırlanır;
+              parçalanmış ve paketlenmiş olarak adresinize teslim edilir.
+            </p>
+            <span className="mt-6 inline-flex w-fit items-center gap-2 rounded-full bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground transition-transform group-hover:scale-105">
+              Detayları İncele <ArrowRight className="h-4 w-4" />
+            </span>
+          </div>
+        </Link>
+      </section>
+
       <section className="container mx-auto px-4 pb-8">
         <div
           className="overflow-hidden rounded-3xl bg-primary text-primary-foreground"
