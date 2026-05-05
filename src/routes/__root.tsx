@@ -58,6 +58,7 @@ export const Route = createRootRoute({
         href: appCss,
       },
       { rel: "canonical", href: "https://vasfi-bey.lovable.app" },
+      { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },
     ],
     scripts: [
       {
