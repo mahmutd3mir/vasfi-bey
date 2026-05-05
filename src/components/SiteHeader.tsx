@@ -1,19 +1,14 @@
 import { Link } from "@tanstack/react-router";
-import { Phone } from "lucide-react";
-import logoImg from "@/assets/vasfi-bey-logo.png";
+import { Leaf, Phone } from "lucide-react";
 
 export function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-border/60 bg-background/85 backdrop-blur-md">
       <div className="container mx-auto flex h-20 items-center justify-between px-4">
         <Link to="/" className="flex items-center gap-2">
-          <img
-            src={logoImg}
-            alt="Vasfi Bey logo"
-            width={44}
-            height={44}
-            className="h-11 w-11 object-contain"
-          />
+          <div className="flex h-11 w-11 items-center justify-center rounded-full bg-primary text-primary-foreground shadow-sm">
+            <Leaf className="h-6 w-6" />
+          </div>
           <div className="leading-tight">
             <div className="font-script text-2xl text-primary">Vasfi Bey</div>
             <div className="text-[10px] font-semibold uppercase tracking-widest text-muted-foreground">
