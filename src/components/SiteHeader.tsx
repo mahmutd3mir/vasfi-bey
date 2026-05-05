@@ -21,6 +21,7 @@ export function SiteHeader() {
           {[
             { to: "/", label: "Ana Sayfa" },
             { to: "/urunlerimiz", label: "Ürünlerimiz" },
+            { to: "/kurban-kesimi", label: "Kurban Kesimi" },
             { to: "/hakkimizda", label: "Hakkımızda" },
             { to: "/iletisim", label: "İletişim" },
           ].map((l) => (
@@ -49,6 +50,7 @@ export function SiteHeader() {
         {[
           { to: "/", label: "Ana Sayfa" },
           { to: "/urunlerimiz", label: "Ürünler" },
+          { to: "/kurban-kesimi", label: "Kurban" },
           { to: "/hakkimizda", label: "Hakkımızda" },
           { to: "/iletisim", label: "İletişim" },
         ].map((l) => (

@@ -22,6 +22,7 @@ export function SiteFooter() {
           <ul className="space-y-2 text-sm text-muted-foreground">
             <li><Link to="/" className="hover:text-primary">Ana Sayfa</Link></li>
             <li><Link to="/urunlerimiz" className="hover:text-primary">Ürünlerimiz</Link></li>
+            <li><Link to="/kurban-kesimi" className="hover:text-primary">Kurban Kesimi</Link></li>
             <li><Link to="/hakkimizda" className="hover:text-primary">Hakkımızda</Link></li>
             <li><Link to="/iletisim" className="hover:text-primary">İletişim</Link></li>
           </ul>
