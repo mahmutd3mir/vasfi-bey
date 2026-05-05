@@ -10,6 +10,7 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as UrunlerimizRouteImport } from './routes/urunlerimiz'
+import { Route as KurbanKesimiRouteImport } from './routes/kurban-kesimi'
 import { Route as IletisimRouteImport } from './routes/iletisim'
 import { Route as HakkimizdaRouteImport } from './routes/hakkimizda'
 import { Route as IndexRouteImport } from './routes/index'
@@ -17,6 +18,11 @@ import { Route as IndexRouteImport } from './routes/index'
 const UrunlerimizRoute = UrunlerimizRouteImport.update({
   id: '/urunlerimiz',
   path: '/urunlerimiz',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const KurbanKesimiRoute = KurbanKesimiRouteImport.update({
+  id: '/kurban-kesimi',
+  path: '/kurban-kesimi',
   getParentRoute: () => rootRouteImport,
 } as any)
 const IletisimRoute = IletisimRouteImport.update({
@@ -39,12 +45,14 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/hakkimizda': typeof HakkimizdaRoute
   '/iletisim': typeof IletisimRoute
+  '/kurban-kesimi': typeof KurbanKesimiRoute
   '/urunlerimiz': typeof UrunlerimizRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/hakkimizda': typeof HakkimizdaRoute
   '/iletisim': typeof IletisimRoute
+  '/kurban-kesimi': typeof KurbanKesimiRoute
   '/urunlerimiz': typeof UrunlerimizRoute
 }
 export interface FileRoutesById {
@@ -52,20 +60,33 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/hakkimizda': typeof HakkimizdaRoute
   '/iletisim': typeof IletisimRoute
+  '/kurban-kesimi': typeof KurbanKesimiRoute
   '/urunlerimiz': typeof UrunlerimizRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/hakkimizda' | '/iletisim' | '/urunlerimiz'
+  fullPaths:
+    | '/'
+    | '/hakkimizda'
+    | '/iletisim'
+    | '/kurban-kesimi'
+    | '/urunlerimiz'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/hakkimizda' | '/iletisim' | '/urunlerimiz'
-  id: '__root__' | '/' | '/hakkimizda' | '/iletisim' | '/urunlerimiz'
+  to: '/' | '/hakkimizda' | '/iletisim' | '/kurban-kesimi' | '/urunlerimiz'
+  id:
+    | '__root__'
+    | '/'
+    | '/hakkimizda'
+    | '/iletisim'
+    | '/kurban-kesimi'
+    | '/urunlerimiz'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   HakkimizdaRoute: typeof HakkimizdaRoute
   IletisimRoute: typeof IletisimRoute
+  KurbanKesimiRoute: typeof KurbanKesimiRoute
   UrunlerimizRoute: typeof UrunlerimizRoute
 }
 
@@ -76,6 +97,13 @@ declare module '@tanstack/react-router' {
       path: '/urunlerimiz'
       fullPath: '/urunlerimiz'
       preLoaderRoute: typeof UrunlerimizRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/kurban-kesimi': {
+      id: '/kurban-kesimi'
+      path: '/kurban-kesimi'
+      fullPath: '/kurban-kesimi'
+      preLoaderRoute: typeof KurbanKesimiRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/iletisim': {
@@ -106,8 +134,18 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   HakkimizdaRoute: HakkimizdaRoute,
   IletisimRoute: IletisimRoute,
+  KurbanKesimiRoute: KurbanKesimiRoute,
   UrunlerimizRoute: UrunlerimizRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
   ._addFileTypes<FileRouteTypes>()
+
+import type { getRouter } from './router.tsx'
+import type { createStart } from '@tanstack/react-start'
+declare module '@tanstack/react-start' {
+  interface Register {
+    ssr: true
+    router: Awaited<ReturnType<typeof getRouter>>
+  }
+}
