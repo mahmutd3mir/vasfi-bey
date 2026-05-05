@@ -69,7 +69,7 @@ export const Route = createRootRoute({
           image: "https://vasfi-bey.lovable.app/og.png",
           description: "Batman'da doğal süt, peynir, yoğurt ve köy yumurtası üretimi. WhatsApp ile sipariş, kapıda teslimat.",
           url: "https://vasfi-bey.lovable.app",
-          telephone: ["+905375768585", "+905316881414"],
+          telephone: ["+905375768585", "+905308778572"],
           address: {
             "@type": "PostalAddress",
             addressLocality: "Batman",

@@ -31,7 +31,7 @@ export function SiteFooter() {
           <h4 className="mb-3 text-sm font-semibold text-foreground">İletişim</h4>
           <ul className="space-y-2 text-sm text-muted-foreground">
             <li className="flex items-center gap-2"><Phone className="h-4 w-4 text-primary" /> 0537 576 85 85</li>
-            <li className="flex items-center gap-2"><Phone className="h-4 w-4 text-primary" /> 0531 688 14 14</li>
+            <li className="flex items-center gap-2"><Phone className="h-4 w-4 text-primary" /> 0530 877 85 72</li>
             <li className="flex items-center gap-2"><MessageCircle className="h-4 w-4 text-primary" /> WhatsApp Sipariş</li>
             <li className="flex items-center gap-2"><Truck className="h-4 w-4 text-primary" /> Kapıda Teslimat</li>
           </ul>
